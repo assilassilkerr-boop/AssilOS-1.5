@@ -1,4 +1,3 @@
-<div align="center">
 <img src="doc/fennec.svg" alt="AssilOS 1.5 Mascot" width="120" height="120">
 
 
@@ -20,7 +19,7 @@ To build AssilOS 1.5, you need:
 
 - Linux distros/macOS/BSD (or Windows with Git bash/Crygwin/MSYS2)
 - NASM assembler
-- CPU must ave 64-bit instruction
+- CPU must have 64-bit instruction
 
 ## ⚖️ Rules
 
