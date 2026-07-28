@@ -3,7 +3,7 @@
 
 # AssilOS 1.5
 
-AssilOS 1.5 is a minimal exokernel 64-bit x86 operating system based on BareMetal exokernel. It runs directly from BIOS without requiring any underlying operating system.
+AssilOS 1.5 is a minimal exokernel 64-bit x86 operating system based on BareMetal exokernel.
 
 ## 🙏 Credits
 
@@ -20,6 +20,7 @@ To build AssilOS 1.5, you need:
 - Linux distros/macOS/BSD (or Windows with Git bash/Crygwin/MSYS2)
 - NASM assembler
 - CPU must have 64-bit instruction
+- any features (BMFS, Pure64, or get features from [Infinity Return](https://github.com/infinityreturn) needed
 
 ## ⚖️ Rules
 
